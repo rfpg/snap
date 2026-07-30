@@ -1,0 +1,7 @@
+- !<Filter/9b929f54-9406-4b90-bbdd-14ce55a1ace8>
+  PackagePath: ""
+  IncludeStatic: true
+  IncludeDynamic: true
+  IncludeIntangible: false
+  OnlyLayers: 0
+  SkipLayers: 0

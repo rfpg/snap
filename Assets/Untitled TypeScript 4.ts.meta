@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/21aa2c6d-c040-4615-a324-cbb01148e736>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 9f331c8e-f657-46d7-b29a-1dc7d022c642
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 9f331c8e-f657-46d7-b29a-1dc7d022c642
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 81cb77db-cb8e-4549-aacc-37a0671a9a63
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/81cb77db-cb8e-4549-aacc-37a0671a9a63>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 396bc348-c1c7-4785-b902-b8c6f192f8a7
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cube1: false
+    cube2: false
+    cube3: false
+    successObject: false
+    xzTolerance: false
+    yStackSpacing: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - cube1: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cube2: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cube3: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      xzTolerance: 0.060000
+      yStackSpacing: 0.100000
+      successObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input SceneObject cube1
+    - // @input SceneObject cube2
+    - // @input SceneObject cube3
+    - '// @input float xzTolerance = 0.06 {"widget":"slider", "min":0.01, "max":0.15, "step":0.005}'
+    - '// @input float yStackSpacing = 0.1 {"widget":"slider", "min":0.03, "max":0.2, "step":0.005}'
+    - // @input SceneObject successObject

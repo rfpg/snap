@@ -1,0 +1,448 @@
+- !<ObjectPrefab/711ca7d5-5c7e-4dcb-8d02-0c36f90e6db0>
+  PackagePath: ""
+  objects:
+    - !<own> 9b0506b9-f382-4c59-a3e7-1624386c9ab9
+  LazyLoading: false
+  RetainAssets: true
+- !<ScriptComponent/05a3ebb9-8a56-4a07-8041-2f5592a24872>
+  PrefabRemaps:
+    []
+  Name: ScreenTransformToMaterialProperty
+  Enabled: true
+  ScriptAsset: !<reference> ff3a749f-f0af-4ac2-9876-4742d89fff93
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      tracker: !<reference.ScreenTransform> 31e26984-aeae-4b25-9a51-e726f2523d2d
+      material: !<reference.Material> c8088453-af39-47f9-8c97-5de2317cf724
+      property: center
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/0953998b-f6ee-4c77-8534-6d0cb25aa150>
+  PrefabRemaps:
+    []
+  Name: Rectangle Setter
+  Enabled: true
+  Layers: 1048576
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7b13bb8e-35e8-42df-8b9e-491905c1102b
+  Components:
+    - !<own> d5f056b3-e086-4f56-a668-c470c06c0dfa
+    - !<own> d8021dea-a25d-4710-9d0a-76613af25a3d
+- !<SceneObject/1b52b9bf-2485-4773-8433-e3d9980673ee>
+  PrefabRemaps:
+    []
+  Name: "Attach To Hand In 3D [OBJECTS_HERE]"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 120.000000, y: 0.000000, z: -40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a6ef2241-1004-4a76-ba1e-106b176bfa38
+  Components:
+    - !<own> c11b225f-51bc-47e7-a1b8-2656fe71f2dc
+- !<ObjectTracking/1e5441fd-7018-44f3-baa7-d9ea41adb1cb>
+  PrefabRemaps:
+    []
+  Name: Object Tracking
+  Enabled: true
+  ObjectTrackingType: Hand
+  Model: !<reference> 00000000-0000-0000-0000-000000000000
+  AttachmentPoint: Center
+- !<ScreenTransform/24601cda-3280-4132-ad81-26e20d0d8f2d>
+  PrefabRemaps:
+    []
+  Name: Screen Transform
+  Enabled: true
+  IsAdvanced: false
+  Constraints:
+    pinToLeft: false
+    pinToTop: false
+    pinToRight: false
+    pinToBottom: false
+    fixedWidth: false
+    fixedHeight: false
+    deactivatedFixedSprite: false
+    deactivatedFixedPivot: false
+  Pivot: {x: 0.000000, y: 0.000000}
+  Transform:
+    position: {x: 0.000000, y: 0.000000, z: -40.000000}
+    rotation: {x: 0.000000, y: -0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  RawMode: true
+  ForceBasic: true
+  Anchor:
+    left: -1.000000
+    bottom: -1.000000
+    right: 1.000000
+    top: 1.000000
+  Offset:
+    left: 0.000000
+    bottom: 0.000000
+    right: 0.000000
+    top: 0.000000
+- !<RenderMeshVisual/2c8ad9c3-6d42-4787-b152-f09596ebf83a>
+  PrefabRemaps:
+    []
+  Name: Mesh Visual 1
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 7f0d4a5f-edc1-475e-a916-df41064c255d
+  Mesh: !<reference> 45862af2-f144-425f-8834-9381db6fde8a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ScreenTransform/31e26984-aeae-4b25-9a51-e726f2523d2d>
+  PrefabRemaps:
+    []
+  Name: Screen Transform
+  Enabled: true
+  IsAdvanced: false
+  Constraints:
+    pinToLeft: false
+    pinToTop: false
+    pinToRight: false
+    pinToBottom: false
+    fixedWidth: false
+    fixedHeight: false
+    deactivatedFixedSprite: false
+    deactivatedFixedPivot: false
+  Pivot: {x: 0.000000, y: 0.000000}
+  Transform:
+    position: {x: 0.000000, y: 0.000000, z: -40.000000}
+    rotation: {x: 0.000000, y: -0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  RawMode: true
+  ForceBasic: true
+  Anchor:
+    left: -1.000000
+    bottom: -1.000000
+    right: 1.000000
+    top: 1.000000
+  Offset:
+    left: 0.000000
+    bottom: 0.000000
+    right: 0.000000
+    top: 0.000000
+- !<SceneObject/65220ef2-7dbd-4b9c-9359-94a79045f7ab>
+  PrefabRemaps:
+    []
+  Name: "Parallax Hand Texture [ENABLE_TO_TRY]"
+  Enabled: false
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 90.000000, y: -0.000000, z: 0.000000}
+    Scale: {x: 2.000000, y: 2.000000, z: 2.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> a44c9bd3-ae82-4d18-95bd-2b1f457c68d3
+    - !<own> 05a3ebb9-8a56-4a07-8041-2f5592a24872
+- !<SceneObject/7b13bb8e-35e8-42df-8b9e-491905c1102b>
+  PrefabRemaps:
+    []
+  Name: Hand Segmentation Texture
+  Enabled: true
+  Layers: 2
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 24601cda-3280-4132-ad81-26e20d0d8f2d
+    - !<own> ba59ffe1-86ae-43db-a928-c8792d930c12
+- !<SceneObject/848fdafc-e698-4f8d-bf16-f4afe16cdfc6>
+  PrefabRemaps:
+    []
+  Name: "Simple Hand Texture [ENABLE_TO_TRY]"
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 90.000000, y: -0.000000, z: 0.000000}
+    Scale: {x: 2.000000, y: 2.000000, z: 2.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 2c8ad9c3-6d42-4787-b152-f09596ebf83a
+- !<Camera/92d274ec-81e7-4329-bb00-e4cfb456858c>
+  PrefabRemaps:
+    []
+  Name: Camera
+  Enabled: true
+  renderLayer: 2
+  MipmapLevel: 0
+  RenderOrder: 1
+  Size: 20.000000
+  Near: 1.000000
+  Far: 200.000000
+  Fov: 63.541019
+  ClearColor: !<CameraClearColor>
+    Mode: None
+    Color: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  ClearDepth: !<CameraClearDepth>
+    Mode: None
+    Value: 1.000000
+    InputTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  Aspect: 1.000000
+  CameraType: Orthographic
+  DepthMode: Regular
+  DeviceProperty: All
+  AspectPreset: Custom
+  OitLayers: NoOit
+  RenderTarget: !<reference> 38ae2984-3da7-4a75-8b4b-654a8abfe246
+  DepthStencilRenderTarget: !<reference> 00000000-0000-0000-0000-000000000000
+  MaskTexture: !<reference> 00000000-0000-0000-0000-000000000000
+  RayTracing: !<reference> 00000000-0000-0000-0000-000000000000
+  DevicePropertiesSource: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/9b0506b9-f382-4c59-a3e7-1624386c9ab9>
+  PrefabRemaps:
+    - 05a3ebb9-8a56-4a07-8041-2f5592a24872: 05a3ebb9-8a56-4a07-7fbe-d0aa6d5db78d
+    - 0953998b-f6ee-4c77-8534-6d0cb25aa150: 0953998b-f6ee-4c77-7acb-92f34da55eaf
+    - 1b52b9bf-2485-4773-8433-e3d9980673ee: 1b52b9bf-2485-4773-7bcc-1c2667f98c11
+    - 1e5441fd-7018-44f3-baa7-d9ea41adb1cb: 1e5441fd-7018-44f3-4558-2615be524e34
+    - 24601cda-3280-4132-ad81-26e20d0d8f2d: 24601cda-3280-4132-527e-d91df2f270d2
+    - 2c8ad9c3-6d42-4787-b152-f09596ebf83a: 2c8ad9c3-6d42-4787-4ead-0f6a691407c5
+    - 31e26984-aeae-4b25-9a51-e726f2523d2d: 31e26984-aeae-4b25-65ae-18d90dadc2d2
+    - 65220ef2-7dbd-4b9c-9359-94a79045f7ab: 65220ef2-7dbd-4b9c-6ca6-6b586fba0854
+    - 7b13bb8e-35e8-42df-8b9e-491905c1102b: 7b13bb8e-35e8-42df-7461-b6e6fa3eefd4
+    - 848fdafc-e698-4f8d-bf16-f4afe16cdfc6: 848fdafc-e698-4f8d-40e9-0b501e932039
+    - 92d274ec-81e7-4329-bb00-e4cfb456858c: 92d274ec-81e7-4329-44ff-1b304ba97a73
+    - 9b0506b9-f382-4c59-a3e7-1624386c9ab9: 9b0506b9-f382-4c59-5c18-e9dbc7936546
+    - a44c9bd3-ae82-4d18-95bd-2b1f457c68d3: a44c9bd3-ae82-4d18-6a42-d4e0ba83972c
+    - a5072052-bee6-441e-be73-98964287b99a: a5072052-bee6-441e-418c-6769bd784665
+    - a6ef2241-1004-4a76-ba1e-106b176bfa38: a6ef2241-1004-4a76-45e1-ef94e89405c7
+    - ba59ffe1-86ae-43db-a928-c8792d930c12: ba59ffe1-86ae-43db-56d7-3786d26cf3ed
+    - c11b225f-51bc-47e7-a1b8-2656fe71f2dc: c11b225f-51bc-47e7-5e47-d9a9018e0d23
+    - d5f056b3-e086-4f56-a668-c470c06c0dfa: d5f056b3-e086-4f56-5997-3b8f3f93f205
+    - d8021dea-a25d-4710-9d0a-76613af25a3d: d8021dea-a25d-4710-62f5-899ec50da5c2
+    - e703f15a-2de2-462b-aeca-2c1da836d56f: e703f15a-2de2-462b-5135-d3e257c92a90
+    - e7f4d08d-c1e3-4ba2-8ef8-0dbb0d63f317: e7f4d08d-c1e3-4ba2-7107-f244f29c0ce8
+  Name: Hand Segmentation 2D Camera__PLACE_IN_SCENE
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -120.000000, y: 0.000000, z: 40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0953998b-f6ee-4c77-8534-6d0cb25aa150
+    - !<own> a5072052-bee6-441e-be73-98964287b99a
+    - !<own> 1b52b9bf-2485-4773-8433-e3d9980673ee
+  Components:
+    - !<own> 92d274ec-81e7-4329-bb00-e4cfb456858c
+- !<RenderMeshVisual/a44c9bd3-ae82-4d18-95bd-2b1f457c68d3>
+  PrefabRemaps:
+    []
+  Name: Mesh Visual 1
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> c8088453-af39-47f9-8c97-5de2317cf724
+  Mesh: !<reference> 45862af2-f144-425f-8834-9381db6fde8a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/a5072052-bee6-441e-be73-98964287b99a>
+  PrefabRemaps:
+    []
+  Name: Hand Tracking Transform
+  Enabled: true
+  Layers: 1048576
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e703f15a-2de2-462b-aeca-2c1da836d56f
+  Components:
+    - !<own> e7f4d08d-c1e3-4ba2-8ef8-0dbb0d63f317
+- !<SceneObject/a6ef2241-1004-4a76-ba1e-106b176bfa38>
+  PrefabRemaps:
+    []
+  Name: 2D Texture Examples
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 848fdafc-e698-4f8d-bf16-f4afe16cdfc6
+    - !<own> 65220ef2-7dbd-4b9c-9359-94a79045f7ab
+  Components:
+    []
+- !<Image/ba59ffe1-86ae-43db-a928-c8792d930c12>
+  PrefabRemaps:
+    []
+  Name: Image 2
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Fit
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 548c4c53-fb3d-4cb4-8693-060c218fda4a
+  FlipX: false
+  FlipY: false
+  RotationAngle: 0
+  Pivot: {x: 0.000000, y: 0.000000}
+  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
+- !<ScriptComponent/c11b225f-51bc-47e7-a1b8-2656fe71f2dc>
+  PrefabRemaps:
+    []
+  Name: AttachToObjectTracking
+  Enabled: true
+  ScriptAsset: !<reference> 4f4c397d-4e48-4e6e-a862-aae742a680a7
+  ScriptInputsDefault:
+    onTrackingLost: true
+    customTrigger: true
+    trackingFound: true
+    trackingLost: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      onTrackingLost: 1
+      applyRotation: false
+      customTrigger: false
+      trackingFound: tracking_found
+      trackingLost: tracking_lost
+      perspectiveCamera: !<reference.Camera> 00000000-0000-0065-0000-000000000065
+      objectTracking: !<reference.ObjectTracking> 1e5441fd-7018-44f3-baa7-d9ea41adb1cb
+      desiredModelHeight: !<float> 15.000000
+  ScriptTypes:
+    "":
+      {}
+- !<RectangleSetter/d5f056b3-e086-4f56-a668-c470c06c0dfa>
+  PrefabRemaps:
+    []
+  Name: Rectangle Setter
+  Enabled: true
+  CropTexture: !<reference> 82e2dfbd-c87f-4078-9bc5-5eec46147d8b
+- !<ScreenTransform/d8021dea-a25d-4710-9d0a-76613af25a3d>
+  PrefabRemaps:
+    []
+  Name: Screen Transform
+  Enabled: true
+  IsAdvanced: false
+  Constraints:
+    pinToLeft: false
+    pinToTop: false
+    pinToRight: false
+    pinToBottom: false
+    fixedWidth: false
+    fixedHeight: false
+    deactivatedFixedSprite: false
+    deactivatedFixedPivot: false
+  Pivot: {x: 0.000000, y: 0.000000}
+  Transform:
+    position: {x: 0.000000, y: 0.000000, z: -40.000000}
+    rotation: {x: 0.000000, y: -0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  RawMode: true
+  ForceBasic: true
+  Anchor:
+    left: 0.000000
+    bottom: 0.000000
+    right: 0.000000
+    top: 0.000000
+  Offset:
+    left: 0.000000
+    bottom: 0.000000
+    right: 0.000000
+    top: 0.000000
+- !<SceneObject/e703f15a-2de2-462b-aeca-2c1da836d56f>
+  PrefabRemaps:
+    []
+  Name: Hand Tracking Center
+  Enabled: true
+  Layers: 1048576
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 31e26984-aeae-4b25-9a51-e726f2523d2d
+    - !<own> 1e5441fd-7018-44f3-baa7-d9ea41adb1cb
+- !<ScreenTransform/e7f4d08d-c1e3-4ba2-8ef8-0dbb0d63f317>
+  PrefabRemaps:
+    []
+  Name: Screen Transform
+  Enabled: true
+  IsAdvanced: false
+  Constraints:
+    pinToLeft: false
+    pinToTop: false
+    pinToRight: false
+    pinToBottom: false
+    fixedWidth: false
+    fixedHeight: false
+    deactivatedFixedSprite: false
+    deactivatedFixedPivot: false
+  Pivot: {x: 0.000000, y: 0.000000}
+  Transform:
+    position: {x: 0.000000, y: 0.000000, z: -40.000000}
+    rotation: {x: 0.000000, y: -0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  RawMode: true
+  ForceBasic: true
+  Anchor:
+    left: -1.000000
+    bottom: -1.000000
+    right: 1.000000
+    top: 1.000000
+  Offset:
+    left: 0.000000
+    bottom: 0.000000
+    right: 0.000000
+    top: 0.000000

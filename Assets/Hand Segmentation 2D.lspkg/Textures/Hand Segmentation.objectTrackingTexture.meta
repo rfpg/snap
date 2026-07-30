@@ -1,0 +1,16 @@
+- !<AssetImportMetadata/0f895627-b040-25dd-6c5f-9ea7400f4f50>
+  ImportedAssetIds:
+    Texture: !<reference> 82e2dfbd-c87f-4078-9bc5-5eec46147d8b
+  ImporterName: ObjectTrackingTextureImporter
+  PrimaryAsset: !<reference> 82e2dfbd-c87f-4078-9bc5-5eec46147d8b
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    AssetLibraryId: 3PmGxUieeZ8Tl4FQb7kqCl
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

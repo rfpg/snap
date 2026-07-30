@@ -1,0 +1,16 @@
+- !<AssetImportMetadata/bd735c60-542b-4ccb-05fa-6edf89667ecd>
+  ImportedAssetIds:
+    Texture: !<reference> 8b969e27-8433-40f6-ae6f-c24716047989
+  ImporterName: DeviceCameraTextureImporter
+  PrimaryAsset: !<reference> 8b969e27-8433-40f6-ae6f-c24716047989
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    AssetLibraryId: 3PmGxUieeZ8Tl4FQb7kqCl
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

@@ -1,0 +1,7 @@
+- !<Matter/4612e591-1bde-44fc-8ee1-b6bfed0b9214>
+  PackagePath: ""
+  Friction: 0.500000
+  RollingFriction: 0.020000
+  SpinningFriction: 0.020000
+  DynamicBounciness: 0.000000
+  StaticBounciness: 1.000000

@@ -1,0 +1,60 @@
+- !<AssetImportMetadata/4be007cd-f08c-8e57-8961-0a5145a396f7>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 601ef58a-d482-4154-9c8a-f8ea153b87a7
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 601ef58a-d482-4154-9c8a-f8ea153b87a7
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    AssetLibraryId: AcbWuKZQpWVkTUPyAIFhg
+  AssetDataMap:
+    JavaScriptAsset: !<own> 6e01084e-819f-451c-aa21-728baf429714
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/6e01084e-819f-451c-aa21-728baf429714>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 1
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: c371120e-8089-4311-baa5-2e6ff66bd9b3
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    enableLeftHandCollider: false
+    enableLeftHandOccluder: false
+    enableRightHandCollider: false
+    enableRightHandOccluder: false
+    handTrackingLeft: false
+    handTrackingRight: false
+    leftHandCollider: false
+    leftHandMesh: false
+    rightHandCollider: false
+    rightHandMesh: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - handTrackingLeft: !<reference.ObjectTracking3D> 00000000-0000-0000-0000-000000000000
+      enableLeftHandOccluder: false
+      leftHandMesh: !<reference.RenderMeshVisual> 00000000-0000-0000-0000-000000000000
+      enableLeftHandCollider: false
+      leftHandCollider: !<reference.ColliderComponent> 00000000-0000-0000-0000-000000000000
+      handTrackingRight: !<reference.ObjectTracking3D> 00000000-0000-0000-0000-000000000000
+      enableRightHandOccluder: false
+      rightHandMesh: !<reference.RenderMeshVisual> 00000000-0000-0000-0000-000000000000
+      enableRightHandCollider: false
+      rightHandCollider: !<reference.ColliderComponent> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

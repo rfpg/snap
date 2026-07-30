@@ -1,0 +1,16 @@
+- !<AssetImportMetadata/fc02bcf6-69dc-419b-b09f-91663ed2d7e8>
+  ImportedAssetIds:
+    MicrophoneAudioTrack: !<reference> fdd95789-19b4-42a7-8c55-2f860e066d33
+  ImporterName: MicrophoneAudioTrackImporter
+  PrimaryAsset: !<reference> fdd95789-19b4-42a7-8c55-2f860e066d33
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

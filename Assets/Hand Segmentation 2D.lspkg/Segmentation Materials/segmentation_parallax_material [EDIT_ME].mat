@@ -1,0 +1,293 @@
+- !<Material/c8088453-af39-47f9-8c97-5de2317cf724>
+  PackagePath: ""
+  PassesInfo:
+    - !<own> 98b056a2-726e-473a-9289-047b1bdbcfe2
+- !<PassInfo/98b056a2-726e-473a-9289-047b1bdbcfe2>
+  CachedProperties:
+    - Tex1BorderColor:
+        typeIdx: 5
+        value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    - Tex1Dims:
+        typeIdx: 5
+        value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    - Tex1UvMinMax:
+        typeIdx: 5
+        value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    - Tex3BorderColor:
+        typeIdx: 5
+        value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    - Tex3Dims:
+        typeIdx: 5
+        value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    - Tex3UvMinMax:
+        typeIdx: 5
+        value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    - backgroundTexBorderColor:
+        typeIdx: 5
+        value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    - backgroundTexDims:
+        typeIdx: 5
+        value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    - backgroundTexUvMinMax:
+        typeIdx: 5
+        value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    - overrideTimeElapsed:
+        typeIdx: 1
+        value: 0.000000
+    - overrideTimeEnabled:
+        typeIdx: 0
+        value: 0
+    - screenTexBorderColor:
+        typeIdx: 5
+        value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    - screenTexDims:
+        typeIdx: 5
+        value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    - screenTexUvMinMax:
+        typeIdx: 5
+        value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    - segTexBorderColor:
+        typeIdx: 5
+        value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    - segTexDims:
+        typeIdx: 5
+        value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    - segTexUvMinMax:
+        typeIdx: 5
+        value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    - tex2BorderColor:
+        typeIdx: 5
+        value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    - tex2Dims:
+        typeIdx: 5
+        value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+    - tex2UvMinMax:
+        typeIdx: 5
+        value: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  DepthWrite: true
+  DepthTest: true
+  DepthFunction: LessEqual
+  TwoSided: false
+  ColorMask: {x: true, y: true, z: true, w: true}
+  CullMode: Back
+  PolygonOffset: {x: 0.000000, y: 0.000000}
+  FrustumCulling: Auto
+  FrustumCullPad: 0.000000
+  InstanceCount: 1
+  Defines:
+    - NODE_109_DROPLIST_ITEM 0
+    - NODE_Node_109_DROPLIST_ITEM 0
+    - Tweak_N85
+    - Tweak_N87
+    - Tweak_N89
+    - Tweak_N91
+  BlendMode: PremultipliedAlphaAuto
+  Properties:
+    Firespeed:
+      typeIdx: 3
+      value: {x: 2.000000, y: 2.000000}
+    Port_Input0_N090:
+      typeIdx: 1
+      value: 1.000000
+    Port_Input1_N100:
+      typeIdx: 1
+      value: 0.000000
+    Port_Input1_N107:
+      typeIdx: 1
+      value: 0.000000
+    Port_Input2_N100:
+      typeIdx: 1
+      value: 1.000000
+    Port_Input2_N107:
+      typeIdx: 1
+      value: 1.000000
+    Port_Multiplier_N108:
+      typeIdx: 1
+      value: 1.000000
+    Port_RangeMaxA_N073:
+      typeIdx: 1
+      value: 1.000000
+    Port_RangeMaxB_N073:
+      typeIdx: 1
+      value: 1.000000
+    Port_RangeMinA_N073:
+      typeIdx: 1
+      value: -1.000000
+    Port_RangeMinB_N073:
+      typeIdx: 1
+      value: 0.000000
+    PreviewEnabled:
+      typeIdx: 0
+      value: 0
+    PreviewNodeID:
+      typeIdx: 0
+      value: -1
+    Tex1:
+      typeIdx: 9
+      value:
+        id: 23ac272e-ab52-4cc3-9923-83a88ae000c2
+        sampler:
+          filteringMode: Trilinear
+          wrapModeU: Repeat
+          wrapModeV: Repeat
+          wrapModeW: ClampToEdge
+          borderColor: {x: 0.000000, y: 0.000000, z: 0.000000, w: 0.000000}
+          mipmaps: false
+        type: Texture2D
+    Tex1Transform:
+      typeIdx: 7
+      value:
+        0: {x: 1.000000, y: 0.000000, z: 0.000000}
+        1: {x: 0.000000, y: 1.000000, z: 0.000000}
+        2: {x: 0.000000, y: 0.000000, z: 1.000000}
+    Tex3:
+      typeIdx: 9
+      value:
+        id: 1341dee8-bcda-48a4-9d05-29b4c1c9bc12
+        sampler:
+          filteringMode: Trilinear
+          wrapModeU: Repeat
+          wrapModeV: Repeat
+          wrapModeW: ClampToEdge
+          borderColor: {x: 0.000000, y: 0.000000, z: 0.000000, w: 0.000000}
+          mipmaps: false
+        type: Texture2D
+    Tex3Transform:
+      typeIdx: 7
+      value:
+        0: {x: 1.000000, y: 0.000000, z: 0.000000}
+        1: {x: 0.000000, y: 1.000000, z: 0.000000}
+        2: {x: 0.000000, y: 0.000000, z: 1.000000}
+    Tweak_N10:
+      typeIdx: 3
+      value: {x: 1.000000, y: 1.000000}
+    Tweak_N11:
+      typeIdx: 3
+      value: {x: 1.000000, y: 1.000000}
+    Tweak_N2:
+      typeIdx: 3
+      value: {x: 1.000000, y: 0.000000}
+    Tweak_N23:
+      typeIdx: 3
+      value: {x: 1.000000, y: 1.000000}
+    Tweak_N24:
+      typeIdx: 3
+      value: {x: 1.000000, y: 1.000000}
+    Tweak_N25:
+      typeIdx: 3
+      value: {x: 1.000000, y: 1.000000}
+    backgroundTex:
+      typeIdx: 9
+      value:
+        id: ffffffff-ffff-ffff-ffff-ffffffffffff
+        sampler:
+          filteringMode: Trilinear
+          wrapModeU: Repeat
+          wrapModeV: Repeat
+          wrapModeW: ClampToEdge
+          borderColor: {x: 0.000000, y: 0.000000, z: 0.000000, w: 0.000000}
+          mipmaps: false
+        type: Texture2D
+    backgroundTexTransform:
+      typeIdx: 7
+      value:
+        0: {x: 1.000000, y: 0.000000, z: 0.000000}
+        1: {x: 0.000000, y: 1.000000, z: 0.000000}
+        2: {x: 0.000000, y: 0.000000, z: 1.000000}
+    bgOffset:
+      typeIdx: 3
+      value: {x: 1.000000, y: 1.000000}
+    bgSpeed:
+      typeIdx: 3
+      value: {x: 1.000000, y: 1.000000}
+    bgTiling:
+      typeIdx: 3
+      value: {x: 1.000000, y: 1.000000}
+    carOffset:
+      typeIdx: 3
+      value: {x: 0.600000, y: -0.070000}
+    carSpeed:
+      typeIdx: 3
+      value: {x: 4.000000, y: 4.000000}
+    carTiling:
+      typeIdx: 3
+      value: {x: 5.000000, y: 5.000000}
+    center:
+      typeIdx: 3
+      value: {x: 1.000000, y: 1.000000}
+    fireOffset:
+      typeIdx: 3
+      value: {x: 1.000000, y: 0.700000}
+    fireTiling:
+      typeIdx: 3
+      value: {x: 5.000000, y: 5.000000}
+    radius:
+      typeIdx: 1
+      value: 0.500000
+    screenTex:
+      typeIdx: 9
+      value:
+        id: eb916673-99ba-4160-9059-37fc36797a2a
+        sampler:
+          filteringMode: Trilinear
+          wrapModeU: Repeat
+          wrapModeV: Repeat
+          wrapModeW: ClampToEdge
+          borderColor: {x: 0.000000, y: 0.000000, z: 0.000000, w: 0.000000}
+          mipmaps: false
+        type: Texture2D
+    screenTexTransform:
+      typeIdx: 7
+      value:
+        0: {x: 1.000000, y: 0.000000, z: 0.000000}
+        1: {x: 0.000000, y: 1.000000, z: 0.000000}
+        2: {x: 0.000000, y: 0.000000, z: 1.000000}
+    segTex:
+      typeIdx: 9
+      value:
+        id: 38ae2984-3da7-4a75-8b4b-654a8abfe246
+        sampler:
+          filteringMode: Trilinear
+          wrapModeU: Repeat
+          wrapModeV: Repeat
+          wrapModeW: ClampToEdge
+          borderColor: {x: 0.000000, y: 0.000000, z: 0.000000, w: 0.000000}
+          mipmaps: false
+        type: Texture2D
+    segTexTransform:
+      typeIdx: 7
+      value:
+        0: {x: 1.000000, y: 0.000000, z: 0.000000}
+        1: {x: 0.000000, y: 1.000000, z: 0.000000}
+        2: {x: 0.000000, y: 0.000000, z: 1.000000}
+    softness:
+      typeIdx: 1
+      value: 0.500000
+    stOffset:
+      typeIdx: 3
+      value: {x: 0.500000, y: 0.100000}
+    stSpeed:
+      typeIdx: 3
+      value: {x: 1.600000, y: 1.000000}
+    stTiling:
+      typeIdx: 3
+      value: {x: 5.000000, y: 5.000000}
+    tex2:
+      typeIdx: 9
+      value:
+        id: 7b9f5c8d-6d4a-42f8-9b47-7406835c6d74
+        sampler:
+          filteringMode: Trilinear
+          wrapModeU: Repeat
+          wrapModeV: Repeat
+          wrapModeW: ClampToEdge
+          borderColor: {x: 0.000000, y: 0.000000, z: 0.000000, w: 0.000000}
+          mipmaps: false
+        type: Texture2D
+    tex2Transform:
+      typeIdx: 7
+      value:
+        0: {x: 1.000000, y: 0.000000, z: 0.000000}
+        1: {x: 0.000000, y: 1.000000, z: 0.000000}
+        2: {x: 0.000000, y: 0.000000, z: 1.000000}
+  Pass: !<reference> 7a7017f8-4f2d-4b64-af11-832b6882e1f2

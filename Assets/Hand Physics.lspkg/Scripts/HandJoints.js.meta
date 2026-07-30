@@ -1,0 +1,48 @@
+- !<AssetImportMetadata/c081407b-fa64-d531-ca8a-8a67c3ff7737>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 1eb9a6a2-f415-4ab2-a647-1f9b3fd36d90
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 1eb9a6a2-f415-4ab2-a647-1f9b3fd36d90
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    AssetLibraryId: AcbWuKZQpWVkTUPyAIFhg
+  AssetDataMap:
+    JavaScriptAsset: !<own> 67573766-2e2f-4f70-b903-e4d11c3970c0
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/67573766-2e2f-4f70-b903-e4d11c3970c0>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 1
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 00710ace-3724-4454-b4a4-03da63a23a19
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    handJoint: false
+    isLeftHand: false
+    showMesh: false
+    startVisible: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - handJoint: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      isLeftHand: false
+      startVisible: true
+      showMesh: true
+  ScriptTypes:
+    -
+      {}

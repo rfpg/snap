@@ -1,0 +1,16 @@
+- !<AssetImportMetadata/022a22ed-cd20-4a8c-a8ac-a0bd951d8ba2>
+  ImportedAssetIds:
+    Filter: !<reference> 9b929f54-9406-4b90-bbdd-14ce55a1ace8
+  ImporterName: FilterImporter
+  PrimaryAsset: !<reference> 9b929f54-9406-4b90-bbdd-14ce55a1ace8
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

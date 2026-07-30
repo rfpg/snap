@@ -1,0 +1,44 @@
+- !<AssetImportMetadata/43374111-af8d-4e22-ac06-6627b170399d>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> cbf2c177-209c-426c-b3df-4cee9304c153
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> cbf2c177-209c-426c-b3df-4cee9304c153
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> f871b7bd-d387-4452-bbd9-816cd0233cc5
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/f871b7bd-d387-4452-bbd9-816cd0233cc5>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: ad4a0f2f-ec0b-4669-9f33-9bb1ae043672
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    visual: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - visual: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input SceneObject visual

@@ -1,0 +1,71 @@
+- !<AssetImportMetadata/9cbc75ea-2132-4454-8988-3ba94a722b25>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> d935c2f9-c983-488a-b821-150dc7ea88a4
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> d935c2f9-c983-488a-b821-150dc7ea88a4
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> b4102a71-be1a-4851-b721-1cca266f5478
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/b4102a71-be1a-4851-b721-1cca266f5478>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 3959e7bb-6fd1-455c-a02a-42a52c057e21
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cube1: false
+    cube2: false
+    cube3: false
+    failAudio: false
+    introAudio: false
+    introDelay: false
+    minYSpacing: false
+    successObject: false
+    winAudio: false
+    xzTolerance: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - cube1: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cube2: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      cube3: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      xzTolerance: 0.060000
+      minYSpacing: !<float> 3.000000
+      introAudio: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      failAudio: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      winAudio: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      introDelay: 0.500000
+      successObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input SceneObject cube1
+    - // @input SceneObject cube2
+    - // @input SceneObject cube3
+    - '// @input float xzTolerance = 15 {"widget":"slider", "min":1, "max":50, "step":0.5}'
+    - '// @input float minYSpacing = 3 {"widget":"slider", "min":1, "max":30, "step":0.5}'
+    - // @input Component.AudioComponent introAudio
+    - // @input Component.AudioComponent failAudio
+    - // @input Component.AudioComponent winAudio
+    - '// @input float introDelay = 0.5 {"widget":"slider", "min":0, "max":3, "step":0.1}'
+    - // @input SceneObject successObject

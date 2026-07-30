@@ -1,0 +1,56 @@
+- !<AssetImportMetadata/8f224b10-8524-3796-9333-536cda1cd97f>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 4f4c397d-4e48-4e6e-a862-aae742a680a7
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 4f4c397d-4e48-4e6e-a862-aae742a680a7
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    AssetLibraryId: 3PmGxUieeZ8Tl4FQb7kqCl
+  AssetDataMap:
+    JavaScriptAsset: !<own> 5788e89a-a4b6-45be-9381-4fcebcb7d3f5
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/5788e89a-a4b6-45be-9381-4fcebcb7d3f5>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: Attach a 3D object to an Object Tracking object with a tunable depth
+  VersionMajor: 1
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 020cadbe-de78-0228-25eb-26fc83ba6ae5
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    applyRotation: false
+    customTrigger: false
+    desiredModelHeight: false
+    objectTracking: false
+    onTrackingLost: false
+    perspectiveCamera: false
+    trackingFound: false
+    trackingLost: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - onTrackingLost: 1
+      applyRotation: true
+      customTrigger: false
+      trackingFound: tracking_found
+      trackingLost: tracking_lost
+      perspectiveCamera: !<reference.Camera> 00000000-0000-0000-0000-000000000000
+      objectTracking: !<reference.ObjectTracking> 00000000-0000-0000-0000-000000000000
+      desiredModelHeight: !<float> 10.000000
+  ScriptTypes:
+    -
+      {}
